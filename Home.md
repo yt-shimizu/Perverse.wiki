@@ -42,4 +42,4 @@
 * マイナースポット
 
 ## チャット
-* http://www.cometeo.com/room/vEKLiCMV/
+* http://www1.x-feeder.info/amanosagume/
