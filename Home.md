@@ -42,4 +42,4 @@
 * マイナースポット
 
 ## チャット
-* http://www.cometeocom/room/vEKLiCMV/
+* http://www.cometeo.com/room/vEKLiCMV/
