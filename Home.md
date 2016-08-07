@@ -40,3 +40,6 @@
 ## DB
 * ユーザ情報
 * マイナースポット
+
+## チャット
+* http://www.cometeocom/room/vEKLiCMV/
